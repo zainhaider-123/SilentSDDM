@@ -1,2 +1,4 @@
 *__pycache__/
 result*
+config.bat
+node_modules
